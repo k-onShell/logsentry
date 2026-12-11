@@ -1,0 +1,13 @@
+Mar  2 09:12:01 web sshd[811]: Failed password for root from 192.0.2.7 port 40221 ssh2
+Mar  2 09:12:03 web sshd[812]: Failed password for root from 192.0.2.7 port 40222 ssh2
+Mar  2 09:12:05 web sshd[813]: Failed password for root from 192.0.2.7 port 40223 ssh2
+Mar  2 09:12:08 web sshd[814]: Failed password for root from 192.0.2.7 port 40224 ssh2
+Mar  2 09:12:11 web sshd[815]: Failed password for root from 192.0.2.7 port 40225 ssh2
+Mar  2 09:12:14 web sshd[816]: Failed password for root from 192.0.2.7 port 40226 ssh2
+Mar  2 09:12:19 web sshd[817]: Accepted password for root from 192.0.2.7 port 40227 ssh2
+Mar  2 09:20:00 web sshd[820]: Accepted publickey for alice from 198.51.100.4 port 50110 ssh2: ED25519 SHA256:sample
+Mar  2 09:30:01 web sshd[830]: Failed password for invalid user admin from 203.0.113.9 port 33001 ssh2
+Mar  2 09:30:02 web sshd[831]: Failed password for invalid user test from 203.0.113.9 port 33002 ssh2
+Mar  2 09:30:03 web sshd[832]: Failed password for invalid user oracle from 203.0.113.9 port 33003 ssh2
+Mar  2 09:30:04 web sshd[833]: Failed password for invalid user git from 203.0.113.9 port 33004 ssh2
+Mar  2 09:30:05 web sshd[834]: Failed password for invalid user deploy from 203.0.113.9 port 33005 ssh2
